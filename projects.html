@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты и Практика - АСС</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Плавающая кнопка экстренного вызова -->
+    <div class="emergency-button">
+        <a href="tel:+7-XXX-XXX-XXXX" class="emergency-call">
+            <i class="fas fa-phone"></i>
+            <span>ЭКСТРЕННЫЙ ВЫЗОВ</span>
+        </a>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>АСС</h1>
+                    <span data-translate="company_name">Аварийно-Спасательная Служба</span>
+                </div>
+                <div class="header-contacts">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>+7-495-123-4567</span>
+                        <small>24/7</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-translate="nav_home">Главная</a></li>
+                        <li><a href="about.html" data-translate="nav_about">Об АСС</a></li>
+                        <li><a href="services.html" data-translate="nav_services">Услуги</a></li>
+                        <li><a href="equipment.html" data-translate="nav_equipment">Силы и Средства</a></li>
+                        <li><a href="licenses.html" data-translate="nav_licenses">Лицензии</a></li>
+                        <li><a href="projects.html" class="active" data-translate="nav_projects">Проекты</a></li>
+                        <li><a href="contacts.html" data-translate="nav_contacts">Контакты</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html" data-translate="nav_home">Главная</a>
+                <span>/</span>
+                <span data-translate="projects_and_practice">Проекты и Практика</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="projects_and_practice">Проекты и Практика</h1>
+            <p class="page-subtitle" data-translate="experience_demonstration">Демонстрация опыта работы и успешных операций по ликвидации ЧС</p>
+        </div>
+    </section>
+
+    <!-- Статистика проектов -->
+    <section class="projects-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Успешных операций</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">14</div>
+                    <div class="stat-label">Лет опыта</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Готовность</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">Минут среднее время реагирования</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейс 1: Ликвидация разлива нефтепродуктов -->
+    <section class="case-study">
+        <div class="container">
+            <div class="case-header">
+                <h2>Кейс №1: Ликвидация разлива нефтепродуктов на НПЗ</h2>
+                <div class="case-meta">
+                    <span class="case-date">15 марта 2023</span>
+                    <span class="case-location">г. Москва, НПЗ "Московский"</span>
+                    <span class="case-category">Ликвидация разливов нефтепродуктов</span>
+                </div>
+            </div>
+
+            <div class="case-content">
+                <div class="case-section">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Задача</h3>
+                    <p>В результате аварии на технологической установке произошел разлив нефтепродуктов объемом 50 м³ на территории НПЗ. Необходимо было в кратчайшие сроки локализовать разлив, предотвратить попадание нефтепродуктов в грунтовые воды и ликвидировать последствия аварии.</p>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-tools"></i> Решение</h3>
+                    <ul class="solution-steps">
+                        <li><strong>Оценка ситуации:</strong> Выезд специалистов на место аварии в течение 12 минут</li>
+                        <li><strong>Локализация:</strong> Установка боновых заграждений по периметру разлива</li>
+                        <li><strong>Сбор нефтепродуктов:</strong> Применение сорбентов и вакуумных насосов</li>
+                        <li><strong>Очистка территории:</strong> Механическая и химическая очистка загрязненной почвы</li>
+                        <li><strong>Мониторинг:</strong> Контроль качества воздуха и грунтовых вод</li>
+                    </ul>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-check-circle"></i> Результат</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <strong>Время ликвидации:</strong> 8 часов
+                        </div>
+                        <div class="result-item">
+                            <strong>Собранно нефтепродуктов:</strong> 48 м³ (96%)
+                        </div>
+                        <div class="result-item">
+                            <strong>Загрязнение грунтовых вод:</strong> Предотвращено
+                        </div>
+                        <div class="result-item">
+                            <strong>Экологический ущерб:</strong> Минимизирован
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейс 2: Газоспасательные работы -->
+    <section class="case-study">
+        <div class="container">
+            <div class="case-header">
+                <h2>Кейс №2: Газоспасательные работы на химическом предприятии</h2>
+                <div class="case-meta">
+                    <span class="case-date">22 июля 2023</span>
+                    <span class="case-location">г. Казань, ООО "Химзавод"</span>
+                    <span class="case-category">Газоспасательные работы</span>
+                </div>
+            </div>
+
+            <div class="case-content">
+                <div class="case-section">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Задача</h3>
+                    <p>При проведении плановых работ на химическом предприятии произошла утечка токсичного газа. Концентрация превысила ПДК в 15 раз. Требовалось эвакуировать персонал и локализовать утечку в условиях загазованности.</p>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-tools"></i> Решение</h3>
+                    <ul class="solution-steps">
+                        <li><strong>Эвакуация:</strong> Организация эвакуации 150 человек из опасной зоны</li>
+                        <li><strong>Разведка:</strong> Определение источника утечки с помощью газоанализаторов</li>
+                        <li><strong>Локализация:</strong> Установка временных заглушек на поврежденном участке</li>
+                        <li><strong>Дегазация:</strong> Применение специальных нейтрализующих веществ</li>
+                        <li><strong>Вентиляция:</strong> Принудительная вентиляция помещений</li>
+                    </ul>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-check-circle"></i> Результат</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <strong>Время эвакуации:</strong> 25 минут
+                        </div>
+                        <div class="result-item">
+                            <strong>Пострадавших:</strong> 0 человек
+                        </div>
+                        <div class="result-item">
+                            <strong>Время локализации:</strong> 3 часа
+                        </div>
+                        <div class="result-item">
+                            <strong>Концентрация газа:</strong> Снижена до ПДК
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейс 3: Промышленная безопасность -->
+    <section class="case-study">
+        <div class="container">
+            <div class="case-header">
+                <h2>Кейс №3: Аварийно-спасательные работы на ОПО</h2>
+                <div class="case-meta">
+                    <span class="case-date">8 ноября 2023</span>
+                    <span class="case-location">г. Екатеринбург, ООО "Металлург"</span>
+                    <span class="case-category">Промышленная безопасность</span>
+                </div>
+            </div>
+
+            <div class="case-content">
+                <div class="case-section">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Задача</h3>
+                    <p>На металлургическом предприятии произошла авария с обрушением конструкций. Под завалами оказались 3 человека. Требовалось провести спасательные работы в условиях повышенной опасности и ограниченного времени.</p>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-tools"></i> Решение</h3>
+                    <ul class="solution-steps">
+                        <li><strong>Разведка:</strong> Обследование зоны обрушения с применением тепловизоров</li>
+                        <li><strong>Стабилизация:</strong> Укрепление конструкций для предотвращения дальнейших обрушений</li>
+                        <li><strong>Извлечение:</strong> Поэтапное извлечение пострадавших с применением гидравлического инструмента</li>
+                        <li><strong>Медицинская помощь:</strong> Оказание первой медицинской помощи на месте</li>
+                        <li><strong>Эвакуация:</strong> Транспортировка пострадавших в медицинские учреждения</li>
+                    </ul>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-check-circle"></i> Результат</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <strong>Время спасательных работ:</strong> 4 часа
+                        </div>
+                        <div class="result-item">
+                            <strong>Спасено людей:</strong> 3 человека
+                        </div>
+                        <div class="result-item">
+                            <strong>Пострадавших:</strong> 1 человек (легкие травмы)
+                        </div>
+                        <div class="result-item">
+                            <strong>Дальнейших обрушений:</strong> Предотвращено
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейс 4: Химическая безопасность -->
+    <section class="case-study">
+        <div class="container">
+            <div class="case-header">
+                <h2>Кейс №4: Ликвидация последствий химической аварии</h2>
+                <div class="case-meta">
+                    <span class="case-date">12 декабря 2023</span>
+                    <span class="case-location">г. Волгоград, ООО "Химкомбинат"</span>
+                    <span class="case-category">Химическая безопасность</span>
+                </div>
+            </div>
+
+            <div class="case-content">
+                <div class="case-section">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Задача</h3>
+                    <p>В результате нарушения технологического процесса произошел выброс токсичных химических веществ в атмосферу. Облако зараженного воздуха распространялось в сторону жилых кварталов. Требовалось нейтрализовать выброс и защитить население.</p>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-tools"></i> Решение</h3>
+                    <ul class="solution-steps">
+                        <li><strong>Мониторинг:</strong> Постоянный контроль концентрации токсичных веществ</li>
+                        <li><strong>Нейтрализация:</strong> Применение специальных нейтрализующих реагентов</li>
+                        <li><strong>Защита населения:</strong> Информирование и рекомендации по защите</li>
+                        <li><strong>Очистка территории:</strong> Дезактивация загрязненных участков</li>
+                        <li><strong>Контроль:</strong> Медицинское обследование пострадавших</li>
+                    </ul>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-check-circle"></i> Результат</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <strong>Время нейтрализации:</strong> 6 часов
+                        </div>
+                        <div class="result-item">
+                            <strong>Концентрация в воздухе:</strong> Снижена до ПДК
+                        </div>
+                        <div class="result-item">
+                            <strong>Пострадавших среди населения:</strong> 0 человек
+                        </div>
+                        <div class="result-item">
+                            <strong>Экологический ущерб:</strong> Минимизирован
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кейс 5: Комплексная операция -->
+    <section class="case-study">
+        <div class="container">
+            <div class="case-header">
+                <h2>Кейс №5: Комплексная ликвидация последствий техногенной аварии</h2>
+                <div class="case-meta">
+                    <span class="case-date">5 января 2024</span>
+                    <span class="case-location">г. Самара, Промышленная зона</span>
+                    <span class="case-category">Комплексная операция</span>
+                </div>
+            </div>
+
+            <div class="case-content">
+                <div class="case-section">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Задача</h3>
+                    <p>Каскадная авария на промышленном объекте привела к множественным выбросам различных опасных веществ, пожарам и угрозе для окружающей среды. Требовалось комплексное решение с привлечением всех имеющихся ресурсов.</p>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-tools"></i> Решение</h3>
+                    <ul class="solution-steps">
+                        <li><strong>Координация:</strong> Создание единого штаба по ликвидации ЧС</li>
+                        <li><strong>Разделение зон:</strong> Выделение зон ответственности для различных служб</li>
+                        <li><strong>Тушение пожаров:</strong> Применение специальных огнетушащих веществ</li>
+                        <li><strong>Нейтрализация:</strong> Комплексная нейтрализация всех видов загрязнений</li>
+                        <li><strong>Мониторинг:</strong> Круглосуточный контроль экологической обстановки</li>
+                    </ul>
+                </div>
+
+                <div class="case-section">
+                    <h3><i class="fas fa-check-circle"></i> Результат</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <strong>Время полной ликвидации:</strong> 72 часа
+                        </div>
+                        <div class="result-item">
+                            <strong>Привлечено специалистов:</strong> 45 человек
+                        </div>
+                        <div class="result-item">
+                            <strong>Использовано техники:</strong> 12 единиц
+                        </div>
+                        <div class="result-item">
+                            <strong>Экологический ущерб:</strong> Минимизирован на 95%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Достижения и награды -->
+    <section class="achievements">
+        <div class="container">
+            <h2>Достижения и Награды</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Лучшая АСС региона</h3>
+                    <p>2023 год</p>
+                    <span>Министерство по чрезвычайным ситуациям</span>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>За оперативность реагирования</h3>
+                    <p>2023 год</p>
+                    <span>Ростехнадзор</span>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>За экологическую безопасность</h3>
+                    <p>2022 год</p>
+                    <span>Министерство природных ресурсов</span>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>За профессионализм</h3>
+                    <p>2022 год</p>
+                    <span>Ассоциация спасателей</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7-XXX-XXX-XXXX (24/7)</p>
+                    <p><i class="fas fa-envelope"></i> info@ass-company.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Документы</h3>
+                    <ul>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="licenses.html#certificates">Сертификаты</a></li>
+                        <li><a href="licenses.html#sro">Допуски СРО</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="services.html">Все услуги</a></li>
+                        <li><a href="services.html#lrn">ЛРН</a></li>
+                        <li><a href="services.html#industrial">Промбезопасность</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="equipment.html">Силы и средства</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 АСС. Все права защищены. | <a href="privacy.html">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

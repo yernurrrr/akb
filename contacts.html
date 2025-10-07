@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты 24/7 - АСС</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Плавающая кнопка экстренного вызова -->
+    <div class="emergency-button">
+        <a href="tel:+7-XXX-XXX-XXXX" class="emergency-call">
+            <i class="fas fa-phone"></i>
+            <span>ЭКСТРЕННЫЙ ВЫЗОВ</span>
+        </a>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>АСС</h1>
+                    <span data-translate="company_name">Аварийно-Спасательная Служба</span>
+                </div>
+                <div class="header-contacts">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>+7-495-123-4567</span>
+                        <small>24/7</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-translate="nav_home">Главная</a></li>
+                        <li><a href="about.html" data-translate="nav_about">Об АСС</a></li>
+                        <li><a href="services.html" data-translate="nav_services">Услуги</a></li>
+                        <li><a href="equipment.html" data-translate="nav_equipment">Силы и Средства</a></li>
+                        <li><a href="licenses.html" data-translate="nav_licenses">Лицензии</a></li>
+                        <li><a href="projects.html" data-translate="nav_projects">Проекты</a></li>
+                        <li><a href="contacts.html" class="active" data-translate="nav_contacts">Контакты</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html" data-translate="nav_home">Главная</a>
+                <span>/</span>
+                <span data-translate="nav_contacts">Контакты</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Экстренные контакты -->
+    <section class="emergency-contacts">
+        <div class="container">
+            <h1 data-translate="emergency_contacts_title">Экстренные Контакты 24/7</h1>
+            <div class="emergency-grid">
+                <div class="emergency-card primary">
+                    <div class="emergency-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h2 data-translate="main_emergency_number">Главный номер экстренного вызова</h2>
+                    <div class="emergency-number-large">+7-495-123-4567</div>
+                    <p data-translate="round_the_clock_dispatch">Круглосуточная диспетчерская служба</p>
+                    <a href="tel:+7-XXX-XXX-XXXX" class="btn btn-emergency">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="emergency_call">СРОЧНЫЙ ВЫЗОВ</span>
+                    </a>
+                </div>
+
+                <div class="emergency-card">
+                    <div class="emergency-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-translate="mobile_number">Мобильный номер</h3>
+                    <div class="emergency-number">+7-495-123-4568</div>
+                    <p data-translate="direct_shift_chief">Прямая связь с начальником смены</p>
+                    <a href="tel:+7-XXX-XXX-XXXX" class="btn btn-outline">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="call">Позвонить</span>
+                    </a>
+                </div>
+
+                <div class="emergency-card">
+                    <div class="emergency-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 data-translate="email">Электронная почта</h3>
+                    <div class="emergency-email">emergency@ass-company.ru</div>
+                    <p data-translate="emergency_notifications">Экстренные уведомления</p>
+                    <a href="mailto:emergency@ass-company.ru" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i>
+                        <span data-translate="write">Написать</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Формы обратной связи -->
+    <section class="contact-forms">
+        <div class="container">
+            <h2 data-translate="feedback_forms_title">Формы Обратной Связи</h2>
+            <div class="forms-grid">
+                <!-- Форма экстренного вызова -->
+                <div class="form-card emergency-form">
+                    <h3><i class="fas fa-exclamation-triangle"></i> <span data-translate="emergency_call_form">Экстренный Вызов</span></h3>
+                    <p data-translate="emergency_form_description">Используйте эту форму только в случае чрезвычайной ситуации</p>
+                    <form id="emergency-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="emergency-name" data-translate="your_name">Ваше имя *</label>
+                            <input type="text" id="emergency-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-phone" data-translate="phone">Телефон *</label>
+                            <input type="tel" id="emergency-phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-location" data-translate="incident_location">Место происшествия *</label>
+                            <input type="text" id="emergency-location" name="location" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergency-description" data-translate="situation_description">Описание ситуации *</label>
+                            <textarea id="emergency-description" name="description" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-emergency">
+                            <i class="fas fa-phone"></i>
+                            <span data-translate="emergency_call">ЭКСТРЕННЫЙ ВЫЗОВ</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Форма запроса КП -->
+                <div class="form-card">
+                    <h3><i class="fas fa-file-alt"></i> <span data-translate="request_proposal_form">Запрос Коммерческого Предложения</span></h3>
+                    <p data-translate="proposal_form_description">Заполните форму для получения детального КП</p>
+                    <form id="proposal-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="proposal-name" data-translate="contact_person">Контактное лицо *</label>
+                            <input type="text" id="proposal-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proposal-company" data-translate="organization">Организация *</label>
+                            <input type="text" id="proposal-company" name="company" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proposal-phone" data-translate="phone">Телефон *</label>
+                            <input type="tel" id="proposal-phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proposal-email" data-translate="email">Email *</label>
+                            <input type="email" id="proposal-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proposal-service">Тип услуги *</label>
+                            <select id="proposal-service" name="service" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="lrn">Ликвидация разливов нефтепродуктов</option>
+                                <option value="industrial">Промышленная безопасность</option>
+                                <option value="gas">Газоспасательные работы</option>
+                                <option value="chemical">Химическая безопасность</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="proposal-message">Дополнительная информация</label>
+                            <textarea id="proposal-message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i>
+                            Отправить Запрос
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contact-info">
+        <div class="container">
+            <h2>Контактная Информация</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Адрес</h3>
+                    <p>г. Москва, ул. Примерная, д. 1<br>
+                    Индекс: 123456</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Режим работы</h3>
+                    <p>Круглосуточно<br>
+                    Дежурная смена: 24/7</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@ass-company.ru<br>
+                    emergency@ass-company.ru</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Телефоны</h3>
+                    <p>+7-XXX-XXX-XXXX (основной)<br>
+                    +7-XXX-XXX-XXXX (мобильный)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Реквизиты компании -->
+    <section class="company-details">
+        <div class="container">
+            <h2>Реквизиты Компании</h2>
+            <div class="details-grid">
+                <div class="details-card">
+                    <h3>Юридическая информация</h3>
+                    <div class="details-content">
+                        <p><strong>Полное наименование:</strong> ООО "Аварийно-Спасательная Служба"</p>
+                        <p><strong>Краткое наименование:</strong> ООО "АСС"</p>
+                        <p><strong>ИНН:</strong> 1234567890</p>
+                        <p><strong>КПП:</strong> 123456789</p>
+                        <p><strong>ОГРН:</strong> 1234567890123</p>
+                        <p><strong>ОКПО:</strong> 12345678</p>
+                    </div>
+                </div>
+
+                <div class="details-card">
+                    <h3>Банковские реквизиты</h3>
+                    <div class="details-content">
+                        <p><strong>Банк:</strong> ПАО "Сбербанк"</p>
+                        <p><strong>БИК:</strong> 044525225</p>
+                        <p><strong>Корр. счет:</strong> 30101810400000000225</p>
+                        <p><strong>Расч. счет:</strong> 40702810100000000000</p>
+                    </div>
+                </div>
+
+                <div class="details-card">
+                    <h3>Руководство</h3>
+                    <div class="details-content">
+                        <p><strong>Директор:</strong> Иванов Иван Иванович</p>
+                        <p><strong>Действует на основании:</strong> Устава</p>
+                        <p><strong>Телефон:</strong> +7-XXX-XXX-XXXX</p>
+                        <p><strong>Email:</strong> director@ass-company.ru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта проезда -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Карта Проезда</h2>
+            <div class="map-container">
+                <div class="map-info">
+                    <h3>Дежурная часть АСС</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                    <p><i class="fas fa-phone"></i> +7-495-123-4567 (24/7)</p>
+                    <p><i class="fas fa-clock"></i> Круглосуточно</p>
+                    <div class="map-details">
+                        <p><strong>Ближайшая станция метро:</strong> Примерная (5 минут пешком)</p>
+                        <p><strong>Парковка:</strong> Бесплатная парковка на территории</p>
+                    </div>
+                </div>
+                <div class="map-widget">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.0!2d37.6173!3d55.7558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzIwLjkiTiAzN8KwMzcnMDIuMyJF!5e0!3m2!1sru!2sru!4v1234567890123!5m2!1sru!2sru"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7-XXX-XXX-XXXX (24/7)</p>
+                    <p><i class="fas fa-envelope"></i> info@ass-company.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Документы</h3>
+                    <ul>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="licenses.html#certificates">Сертификаты</a></li>
+                        <li><a href="licenses.html#sro">Допуски СРО</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="services.html">Все услуги</a></li>
+                        <li><a href="services.html#lrn">ЛРН</a></li>
+                        <li><a href="services.html#industrial">Промбезопасность</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="equipment.html">Силы и средства</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 АСС. Все права защищены. | <a href="privacy.html">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

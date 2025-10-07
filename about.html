@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об АСС - Структура и Руководство</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Плавающая кнопка экстренного вызова -->
+    <div class="emergency-button">
+        <a href="tel:+7-XXX-XXX-XXXX" class="emergency-call">
+            <i class="fas fa-phone"></i>
+            <span>ЭКСТРЕННЫЙ ВЫЗОВ</span>
+        </a>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>АСС</h1>
+                    <span data-translate="company_name">Аварийно-Спасательная Служба</span>
+                </div>
+                <div class="header-contacts">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>+7-495-123-4567</span>
+                        <small>24/7</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-translate="nav_home">Главная</a></li>
+                        <li><a href="about.html" class="active" data-translate="nav_about">Об АСС</a></li>
+                        <li><a href="services.html" data-translate="nav_services">Услуги</a></li>
+                        <li><a href="equipment.html" data-translate="nav_equipment">Силы и Средства</a></li>
+                        <li><a href="licenses.html" data-translate="nav_licenses">Лицензии</a></li>
+                        <li><a href="projects.html" data-translate="nav_projects">Проекты</a></li>
+                        <li><a href="contacts.html" data-translate="nav_contacts">Контакты</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html" data-translate="nav_home">Главная</a>
+                <span>/</span>
+                <span data-translate="nav_about">Об АСС</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- История компании -->
+    <section class="company-history">
+        <div class="container">
+            <h1 data-translate="about_title">Об Аварийно-Спасательной Службе</h1>
+            <div class="history-content">
+                <div class="history-text">
+                    <h2 data-translate="history_title">История создания</h2>
+                    <p data-translate="history_description">Аварийно-Спасательная Служба была создана в 2010 году с целью обеспечения промышленной и экологической безопасности на территории Российской Федерации. За годы работы мы зарекомендовали себя как надежный партнер в сфере аварийно-спасательных работ.</p>
+
+                    <h3 data-translate="achievements_title">Ключевые достижения:</h3>
+                    <ul class="achievements-list">
+                        <li><i class="fas fa-check"></i> <span data-translate="achievement_1">Более 500 успешно выполненных операций</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="achievement_2">100% готовность к реагированию на ЧС</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="achievement_3">Аттестация по всем направлениям деятельности</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="achievement_4">Собственная техническая база</span></li>
+                    </ul>
+                </div>
+                <div class="history-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">14</div>
+                        <div class="stat-label" data-translate="years_experience">лет опыта</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label" data-translate="operations">операций</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label" data-translate="specialists">специалистов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label" data-translate="equipment_units">единиц техники</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Миссия и видение -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mission-grid">
+                <div class="mission-item">
+                    <i class="fas fa-bullseye"></i>
+                    <h2 data-translate="mission_title">Миссия</h2>
+                    <p data-translate="mission_text">Обеспечение промышленной и экологической безопасности путем оперативного реагирования на чрезвычайные ситуации любой сложности, минимизации ущерба и защиты жизни и здоровья людей.</p>
+                </div>
+                <div class="mission-item">
+                    <i class="fas fa-eye"></i>
+                    <h2 data-translate="vision_title">Видение</h2>
+                    <p data-translate="vision_text">Стать ведущей аварийно-спасательной службой в регионе, обеспечивающей высочайший уровень готовности и профессионализма в сфере ликвидации последствий ЧС.</p>
+                </div>
+                <div class="mission-item">
+                    <i class="fas fa-heart"></i>
+                    <h2 data-translate="values_title">Ценности</h2>
+                    <p data-translate="values_text">Профессионализм, ответственность, готовность к действию, командная работа, непрерывное совершенствование и соблюдение высочайших стандартов безопасности.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Организационная структура -->
+    <section class="organizational-structure">
+        <div class="container">
+            <h2 data-translate="org_structure_title">Организационная Структура АСС</h2>
+            <div class="structure-diagram">
+                <div class="structure-level">
+                    <div class="position-card director">
+                        <div class="position-photo">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3 data-translate="director_title">Директор АСС</h3>
+                        <p>Иванов И.И.</p>
+                        <span class="position-desc" data-translate="general_management">Общее руководство</span>
+                    </div>
+                </div>
+
+                <div class="structure-level">
+                    <div class="position-card">
+                        <div class="position-photo">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3 data-translate="service_chief_title">Начальник службы</h3>
+                        <p>Петров П.П.</p>
+                        <span class="position-desc" data-translate="operational_management">Оперативное управление</span>
+                    </div>
+                    <div class="position-card">
+                        <div class="position-photo">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3>Начальник отдела качества</h3>
+                        <p>Сидоров С.С.</p>
+                        <span class="position-desc">Контроль качества</span>
+                    </div>
+                </div>
+
+                <div class="structure-level">
+                    <div class="position-card">
+                        <div class="position-photo">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Начальник технической службы</h3>
+                        <p>Козлов К.К.</p>
+                        <span class="position-desc">Техническое обеспечение</span>
+                    </div>
+                    <div class="position-card">
+                        <div class="position-photo">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Начальник смены</h3>
+                        <p>Морозов М.М.</p>
+                        <span class="position-desc">Дежурная смена</span>
+                    </div>
+                    <div class="position-card">
+                        <div class="position-photo">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Начальник отдела документооборота</h3>
+                        <p>Волков В.В.</p>
+                        <span class="position-desc">Документооборот</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Руководство -->
+    <section class="leadership">
+        <div class="container">
+            <h2>Руководство</h2>
+            <div class="leadership-grid">
+                <div class="leader-card">
+                    <div class="leader-photo">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Иванов Иван Иванович</h3>
+                    <p class="leader-position">Директор АСС</p>
+                    <div class="leader-info">
+                        <p><strong>Образование:</strong> Высшее техническое</p>
+                        <p><strong>Опыт работы:</strong> 20 лет в сфере промышленной безопасности</p>
+                        <p><strong>Аттестация:</strong> Аттестованный специалист по промышленной безопасности</p>
+                        <p><strong>Достижения:</strong> Более 200 успешных операций по ликвидации ЧС</p>
+                    </div>
+                </div>
+
+                <div class="leader-card">
+                    <div class="leader-photo">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Петров Петр Петрович</h3>
+                    <p class="leader-position">Начальник службы</p>
+                    <div class="leader-info">
+                        <p><strong>Образование:</strong> Высшее военное</p>
+                        <p><strong>Опыт работы:</strong> 15 лет в спасательных службах</p>
+                        <p><strong>Аттестация:</strong> Спасатель 1 класса, инструктор по газоспасательным работам</p>
+                        <p><strong>Достижения:</strong> Руководитель операций по ликвидации крупных ЧС</p>
+                    </div>
+                </div>
+
+                <div class="leader-card">
+                    <div class="leader-photo">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Сидоров Сергей Сергеевич</h3>
+                    <p class="leader-position">Начальник отдела качества</p>
+                    <div class="leader-info">
+                        <p><strong>Образование:</strong> Высшее техническое</p>
+                        <p><strong>Опыт работы:</strong> 12 лет в области контроля качества</p>
+                        <p><strong>Аттестация:</strong> Аудитор по системам менеджмента качества</p>
+                        <p><strong>Достижения:</strong> Внедрение системы ISO 9001 в организации</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сертификаты и награды -->
+    <section class="certificates-awards">
+        <div class="container">
+            <h2>Сертификаты и награды</h2>
+            <div class="certificates-grid">
+                <div class="certificate-item">
+                    <i class="fas fa-medal"></i>
+                    <h3>Лучшая АСС региона</h3>
+                    <p>2023 год</p>
+                    <span>Министерство по чрезвычайным ситуациям</span>
+                </div>
+                <div class="certificate-item">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Сертификат ISO 9001</h3>
+                    <p>2022-2025</p>
+                    <span>Международная сертификация</span>
+                </div>
+                <div class="certificate-item">
+                    <i class="fas fa-award"></i>
+                    <h3>Аттестация МЧС</h3>
+                    <p>2023-2026</p>
+                    <span>Министерство МЧС России</span>
+                </div>
+                <div class="certificate-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Допуск СРО</h3>
+                    <p>2023-2026</p>
+                    <span>Саморегулируемая организация</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7-XXX-XXX-XXXX (24/7)</p>
+                    <p><i class="fas fa-envelope"></i> info@ass-company.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Документы</h3>
+                    <ul>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="licenses.html#certificates">Сертификаты</a></li>
+                        <li><a href="licenses.html#sro">Допуски СРО</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="services.html">Все услуги</a></li>
+                        <li><a href="services.html#lrn">ЛРН</a></li>
+                        <li><a href="services.html#industrial">Промбезопасность</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="equipment.html">Силы и средства</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 АСС. Все права защищены. | <a href="privacy.html">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

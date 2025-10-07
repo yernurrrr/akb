@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и Тарифы - АСС</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Плавающая кнопка экстренного вызова -->
+    <div class="emergency-button">
+        <a href="tel:+7-XXX-XXX-XXXX" class="emergency-call">
+            <i class="fas fa-phone"></i>
+            <span>ЭКСТРЕННЫЙ ВЫЗОВ</span>
+        </a>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>АСС</h1>
+                    <span data-translate="company_name">Аварийно-Спасательная Служба</span>
+                </div>
+                <div class="header-contacts">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>+7-495-123-4567</span>
+                        <small>24/7</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-translate="nav_home">Главная</a></li>
+                        <li><a href="about.html" data-translate="nav_about">Об АСС</a></li>
+                        <li><a href="services.html" class="active" data-translate="nav_services">Услуги</a></li>
+                        <li><a href="equipment.html" data-translate="nav_equipment">Силы и Средства</a></li>
+                        <li><a href="licenses.html" data-translate="nav_licenses">Лицензии</a></li>
+                        <li><a href="projects.html" data-translate="nav_projects">Проекты</a></li>
+                        <li><a href="contacts.html" data-translate="nav_contacts">Контакты</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html" data-translate="nav_home">Главная</a>
+                <span>/</span>
+                <span data-translate="services_and_tariffs">Услуги и Тарифы</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="services_and_tariffs">Услуги и Тарифы</h1>
+            <p class="page-subtitle" data-translate="professional_services_24_7">Профессиональные аварийно-спасательные услуги 24/7</p>
+        </div>
+    </section>
+
+    <!-- Каталог услуг -->
+    <section class="services-catalog">
+        <div class="container">
+            <h2 data-translate="services_catalog">Каталог Услуг</h2>
+            <div class="services-grid">
+                <div class="service-card" id="lrn">
+                    <div class="service-icon">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h3 data-translate="oil_spill_cleanup">Ликвидация Разливов Нефтепродуктов (ЛРН)</h3>
+                    <p data-translate="oil_spill_desc">Локализация, сбор и утилизация нефтепродуктов при авариях</p>
+                    <div class="service-features">
+                        <span class="feature" data-translate="response_24_7">24/7 реагирование</span>
+                        <span class="feature" data-translate="modern_equipment">Современное оборудование</span>
+                        <span class="feature" data-translate="certified_specialists">Аттестованные специалисты</span>
+                    </div>
+                    <a href="#lrn-details" class="btn btn-outline" data-translate="more_details">Подробнее</a>
+                </div>
+
+                <div class="service-card" id="industrial">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 data-translate="industrial_safety">Промышленная Безопасность</h3>
+                    <p data-translate="industrial_safety_desc">Аварийно-спасательные работы на опасных производственных объектах</p>
+                    <div class="service-features">
+                        <span class="feature" data-translate="opo_specialization">ОПО специализация</span>
+                        <span class="feature" data-translate="special_equipment">Специальное оборудование</span>
+                        <span class="feature" data-translate="licensed_activity">Лицензированная деятельность</span>
+                    </div>
+                    <a href="#industrial-details" class="btn btn-outline" data-translate="more_details">Подробнее</a>
+                </div>
+
+                <div class="service-card" id="gas">
+                    <div class="service-icon">
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <h3 data-translate="gas_rescue_works">Газоспасательные Работы</h3>
+                    <p data-translate="gas_rescue_desc">Работы в условиях загазованности и кислородной недостаточности</p>
+                    <div class="service-features">
+                        <span class="feature" data-translate="breathing_apparatus">Дыхательные аппараты</span>
+                        <span class="feature" data-translate="gas_analyzers">Газоанализаторы</span>
+                        <span class="feature" data-translate="special_training">Специальная подготовка</span>
+                    </div>
+                    <a href="#gas-details" class="btn btn-outline" data-translate="more_details">Подробнее</a>
+                </div>
+
+                <div class="service-card" id="chemical">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3 data-translate="chemical_safety">Химическая Безопасность</h3>
+                    <p data-translate="chemical_safety_desc">Ликвидация последствий химических аварий и утечек</p>
+                    <div class="service-features">
+                        <span class="feature" data-translate="chemical_protection">Химическая защита</span>
+                        <span class="feature" data-translate="substance_neutralization">Нейтрализация веществ</span>
+                        <span class="feature" data-translate="ecological_safety">Экологическая безопасность</span>
+                    </div>
+                    <a href="#chemical-details" class="btn btn-outline" data-translate="more_details">Подробнее</a>
+                </div>
+
+                <div class="service-card" id="emergency">
+                    <div class="service-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3>Экстренное Реагирование</h3>
+                    <p>Быстрое реагирование на любые чрезвычайные ситуации</p>
+                    <div class="service-features">
+                        <span class="feature">15 минут реагирования</span>
+                        <span class="feature">Круглосуточная готовность</span>
+                        <span class="feature">Комплексный подход</span>
+                    </div>
+                    <a href="#emergency-details" class="btn btn-outline">Подробнее</a>
+                </div>
+
+                <div class="service-card" id="consulting">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Консультационные Услуги</h3>
+                    <p>Экспертные консультации по промышленной безопасности</p>
+                    <div class="service-features">
+                        <span class="feature">Экспертная оценка</span>
+                        <span class="feature">Разработка планов</span>
+                        <span class="feature">Обучение персонала</span>
+                    </div>
+                    <a href="#consulting-details" class="btn btn-outline">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Детальное описание услуг -->
+    <section class="service-details">
+        <div class="container">
+            <!-- ЛРН -->
+            <div class="service-detail" id="lrn-details">
+                <div class="service-document">
+                    <div class="document-header">
+                        <h2>Ликвидация Разливов Нефтепродуктов (ЛРН)</h2>
+                        <div class="document-meta">
+                            <span class="document-number">Документ № ЛРН-001</span>
+                            <span class="document-date">Дата: 01.01.2024</span>
+                        </div>
+                    </div>
+
+                    <div class="document-content">
+                        <div class="document-section">
+                            <h3>Основание</h3>
+                            <p>Работа ведется согласно ФЗ № 116 "О промышленной безопасности опасных производственных объектов", ФЗ № 7 "Об охране окружающей среды", ПП № 1163 "О лицензировании аварийно-спасательных работ".</p>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Состав работ</h3>
+                            <ol class="work-steps">
+                                <li><strong>Оценка ситуации:</strong> Определение масштаба разлива, типа нефтепродуктов, направления распространения</li>
+                                <li><strong>Локализация:</strong> Установка боновых заграждений, создание барьеров для предотвращения распространения</li>
+                                <li><strong>Сбор нефтепродуктов:</strong> Применение сорбентов, вакуумных насосов, скиммеров</li>
+                                <li><strong>Утилизация:</strong> Транспортировка собранных нефтепродуктов на специализированные предприятия</li>
+                                <li><strong>Рекультивация:</strong> Очистка загрязненной почвы, восстановление экосистемы</li>
+                                <li><strong>Мониторинг:</strong> Контроль качества воздуха, воды, почвы</li>
+                            </ol>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Применяемые СИЗ и Оборудование</h3>
+                            <div class="equipment-list">
+                                <div class="equipment-category">
+                                    <h4>Средства индивидуальной защиты:</h4>
+                                    <ul>
+                                        <li>Изолирующие костюмы КИХ-5, КИХ-С</li>
+                                        <li>Дыхательные аппараты АП-2000, АП-98-7К</li>
+                                        <li>Защитные костюмы Л-1, ОЗК</li>
+                                        <li>Респираторы, противогазы</li>
+                                    </ul>
+                                </div>
+                                <div class="equipment-category">
+                                    <h4>Специализированное оборудование:</h4>
+                                    <ul>
+                                        <li>Боновые заграждения различных типов</li>
+                                        <li>Сорбенты (полипропиленовые, торфяные)</li>
+                                        <li>Вакуумные насосы и скиммеры</li>
+                                        <li>Газоанализаторы, детекторы</li>
+                                        <li>Специализированные автомобили</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Тарифы</h3>
+                            <div class="pricing-table">
+                                <div class="pricing-row">
+                                    <span class="service-name">Выезд бригады (до 4 часов)</span>
+                                    <span class="price">от 50 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Локализация разлива</span>
+                                    <span class="price">от 15 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Сбор нефтепродуктов (за м³)</span>
+                                    <span class="price">от 8 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Рекультивация (за м²)</span>
+                                    <span class="price">от 2 500 ₽</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Промышленная безопасность -->
+            <div class="service-detail" id="industrial-details">
+                <div class="service-document">
+                    <div class="document-header">
+                        <h2>Промышленная Безопасность</h2>
+                        <div class="document-meta">
+                            <span class="document-number">Документ № ПБ-001</span>
+                            <span class="document-date">Дата: 01.01.2024</span>
+                        </div>
+                    </div>
+
+                    <div class="document-content">
+                        <div class="document-section">
+                            <h3>Основание</h3>
+                            <p>Работа ведется согласно ФЗ № 116 "О промышленной безопасности опасных производственных объектов", Приказу Ростехнадзора № 233 "О порядке аттестации специалистов".</p>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Состав работ</h3>
+                            <ol class="work-steps">
+                                <li><strong>Анализ рисков:</strong> Оценка опасностей на ОПО, определение зон риска</li>
+                                <li><strong>Разработка планов:</strong> Создание планов ликвидации аварий, эвакуации персонала</li>
+                                <li><strong>Обучение персонала:</strong> Подготовка специалистов по промышленной безопасности</li>
+                                <li><strong>Аварийно-спасательные работы:</strong> Ликвидация последствий аварий на ОПО</li>
+                                <li><strong>Мониторинг:</strong> Контроль состояния оборудования, технологических процессов</li>
+                                <li><strong>Документооборот:</strong> Ведение отчетности, составление актов</li>
+                            </ol>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Применяемые СИЗ и Оборудование</h3>
+                            <div class="equipment-list">
+                                <div class="equipment-category">
+                                    <h4>Средства индивидуальной защиты:</h4>
+                                    <ul>
+                                        <li>Защитные костюмы от механических повреждений</li>
+                                        <li>Каски, защитные очки, перчатки</li>
+                                        <li>Средства защиты органов дыхания</li>
+                                        <li>Специальная обувь</li>
+                                    </ul>
+                                </div>
+                                <div class="equipment-category">
+                                    <h4>Специализированное оборудование:</h4>
+                                    <ul>
+                                        <li>Гидравлические инструменты</li>
+                                        <li>Газоанализаторы и детекторы</li>
+                                        <li>Связное оборудование</li>
+                                        <li>Специализированные автомобили</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Тарифы</h3>
+                            <div class="pricing-table">
+                                <div class="pricing-row">
+                                    <span class="service-name">Анализ рисков ОПО</span>
+                                    <span class="price">от 100 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Разработка планов ЛА</span>
+                                    <span class="price">от 80 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Обучение персонала (человек)</span>
+                                    <span class="price">от 15 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Аварийно-спасательные работы</span>
+                                    <span class="price">от 200 000 ₽</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Газоспасательные работы -->
+            <div class="service-detail" id="gas-details">
+                <div class="service-document">
+                    <div class="document-header">
+                        <h2>Газоспасательные Работы</h2>
+                        <div class="document-meta">
+                            <span class="document-number">Документ № ГС-001</span>
+                            <span class="document-date">Дата: 01.01.2024</span>
+                        </div>
+                    </div>
+
+                    <div class="document-content">
+                        <div class="document-section">
+                            <h3>Основание</h3>
+                            <p>Работа ведется согласно ФЗ № 116 "О промышленной безопасности опасных производственных объектов", ГОСТ 12.4.034-2001 "ССБТ. Средства индивидуальной защиты органов дыхания".</p>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Состав работ</h3>
+                            <ol class="work-steps">
+                                <li><strong>Разведка:</strong> Определение состава и концентрации газов в опасной зоне</li>
+                                <li><strong>Эвакуация:</strong> Организация эвакуации персонала из загазованной зоны</li>
+                                <li><strong>Локализация:</strong> Перекрытие источников утечки газа</li>
+                                <li><strong>Дегазация:</strong> Нейтрализация токсичных газов</li>
+                                <li><strong>Вентиляция:</strong> Принудительная вентиляция помещений</li>
+                                <li><strong>Контроль:</strong> Мониторинг газовой обстановки</li>
+                            </ol>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Применяемые СИЗ и Оборудование</h3>
+                            <div class="equipment-list">
+                                <div class="equipment-category">
+                                    <h4>Средства индивидуальной защиты:</h4>
+                                    <ul>
+                                        <li>Дыхательные аппараты АП-2000, АП-98-7К</li>
+                                        <li>Изолирующие костюмы КИХ-5</li>
+                                        <li>Противогазы различных типов</li>
+                                        <li>Респираторы с фильтрами</li>
+                                    </ul>
+                                </div>
+                                <div class="equipment-category">
+                                    <h4>Специализированное оборудование:</h4>
+                                    <ul>
+                                        <li>Газоанализаторы портативные и стационарные</li>
+                                        <li>Вентиляционное оборудование</li>
+                                        <li>Дегазационные установки</li>
+                                        <li>Связное оборудование</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="document-section">
+                            <h3>Тарифы</h3>
+                            <div class="pricing-table">
+                                <div class="pricing-row">
+                                    <span class="service-name">Разведка газовой обстановки</span>
+                                    <span class="price">от 25 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Эвакуация персонала</span>
+                                    <span class="price">от 30 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Дегазация помещений</span>
+                                    <span class="price">от 50 000 ₽</span>
+                                </div>
+                                <div class="pricing-row">
+                                    <span class="service-name">Мониторинг (сутки)</span>
+                                    <span class="price">от 15 000 ₽</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7-XXX-XXX-XXXX (24/7)</p>
+                    <p><i class="fas fa-envelope"></i> info@ass-company.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Документы</h3>
+                    <ul>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="licenses.html#certificates">Сертификаты</a></li>
+                        <li><a href="licenses.html#sro">Допуски СРО</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="services.html">Все услуги</a></li>
+                        <li><a href="services.html#lrn">ЛРН</a></li>
+                        <li><a href="services.html#industrial">Промбезопасность</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="equipment.html">Силы и средства</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 АСС. Все права защищены. | <a href="privacy.html">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

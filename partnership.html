@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клиентам и Партнерство - АСС</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Плавающая кнопка экстренного вызова -->
+    <div class="emergency-button">
+        <a href="tel:+7-XXX-XXX-XXXX" class="emergency-call">
+            <i class="fas fa-phone"></i>
+            <span>ЭКСТРЕННЫЙ ВЫЗОВ</span>
+        </a>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>АСС</h1>
+                    <span data-translate="company_name">Аварийно-Спасательная Служба</span>
+                </div>
+                <div class="header-contacts">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <div class="emergency-number">
+                        <i class="fas fa-phone"></i>
+                        <span>+7-495-123-4567</span>
+                        <small>24/7</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-translate="nav_home">Главная</a></li>
+                        <li><a href="about.html" data-translate="nav_about">Об АСС</a></li>
+                        <li><a href="services.html" data-translate="nav_services">Услуги</a></li>
+                        <li><a href="equipment.html" data-translate="nav_equipment">Силы и Средства</a></li>
+                        <li><a href="licenses.html" data-translate="nav_licenses">Лицензии</a></li>
+                        <li><a href="projects.html" data-translate="nav_projects">Проекты</a></li>
+                        <li><a href="contacts.html" data-translate="nav_contacts">Контакты</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html" data-translate="nav_home">Главная</a>
+                <span>/</span>
+                <span data-translate="clients_and_partnership">Клиентам и Партнерство</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="clients_and_partnership">Клиентам и Партнерство</h1>
+            <p class="page-subtitle" data-translate="information_base">Информационная база для потенциальных клиентов и партнеров</p>
+        </div>
+    </section>
+
+    <!-- Алгоритм заключения договора -->
+    <section class="contract-algorithm">
+        <div class="container">
+            <h2>Алгоритм Заключения Договора</h2>
+            <div class="algorithm-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Подача заявки</h3>
+                        <p>Клиент подает заявку через форму на сайте, по телефону или электронной почте с указанием требуемых услуг и контактных данных.</p>
+                        <div class="step-details">
+                            <strong>Способы подачи:</strong>
+                            <ul>
+                                <li>Онлайн-форма на сайте</li>
+                                <li>Телефон: +7-XXX-XXX-XXXX</li>
+                                <li>Email: info@ass-company.ru</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Первичная консультация</h3>
+                        <p>Специалист АСС связывается с клиентом в течение 2 часов для уточнения деталей и проведения первичной консультации.</p>
+                        <div class="step-details">
+                            <strong>В ходе консультации:</strong>
+                            <ul>
+                                <li>Анализ потребностей клиента</li>
+                                <li>Оценка рисков и сложности работ</li>
+                                <li>Предварительный расчет стоимости</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Выезд на объект</h3>
+                        <p>При необходимости специалисты выезжают на объект для детального обследования и составления технического задания.</p>
+                        <div class="step-details">
+                            <strong>Обследование включает:</strong>
+                            <ul>
+                                <li>Визуальный осмотр объекта</li>
+                                <li>Оценка технических характеристик</li>
+                                <li>Анализ потенциальных рисков</li>
+                                <li>Фотофиксация состояния</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Составление коммерческого предложения</h3>
+                        <p>На основе полученной информации составляется детальное коммерческое предложение с указанием всех условий сотрудничества.</p>
+                        <div class="step-details">
+                            <strong>КП включает:</strong>
+                            <ul>
+                                <li>Описание работ и услуг</li>
+                                <li>Сроки выполнения</li>
+                                <li>Стоимость и условия оплаты</li>
+                                <li>Гарантии и ответственность</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Согласование условий</h3>
+                        <p>Стороны согласовывают все условия договора, вносят необходимые корректировки и достигают взаимоприемлемых условий.</p>
+                        <div class="step-details">
+                            <strong>Согласование включает:</strong>
+                            <ul>
+                                <li>Обсуждение технических деталей</li>
+                                <li>Корректировка сроков и стоимости</li>
+                                <li>Уточнение условий оплаты</li>
+                                <li>Согласование гарантий</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Подписание договора</h3>
+                        <p>После согласования всех условий стороны подписывают договор, и начинается выполнение работ согласно согласованному плану.</p>
+                        <div class="step-details">
+                            <strong>Договор содержит:</strong>
+                            <ul>
+                                <li>Предмет договора</li>
+                                <li>Права и обязанности сторон</li>
+                                <li>Сроки и порядок выполнения</li>
+                                <li>Условия оплаты и ответственности</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обязательные документы -->
+    <section class="required-documents">
+        <div class="container">
+            <h2>Обязательные Документы для Сотрудничества</h2>
+            <div class="documents-grid">
+                <div class="document-category">
+                    <h3><i class="fas fa-building"></i> Документы организации</h3>
+                    <ul class="document-list">
+                        <li>Свидетельство о государственной регистрации юридического лица</li>
+                        <li>Свидетельство о постановке на учет в налоговом органе (ИНН)</li>
+                        <li>Устав организации</li>
+                        <li>Решение о назначении руководителя</li>
+                        <li>Доверенность на подписание договоров</li>
+                    </ul>
+                </div>
+
+                <div class="document-category">
+                    <h3><i class="fas fa-file-contract"></i> Документы по объекту</h3>
+                    <ul class="document-list">
+                        <li>Правоустанавливающие документы на объект</li>
+                        <li>Техническая документация объекта</li>
+                        <li>Разрешения на ведение деятельности</li>
+                        <li>Страховые документы</li>
+                        <li>Схемы и планы объекта</li>
+                    </ul>
+                </div>
+
+                <div class="document-category">
+                    <h3><i class="fas fa-shield-alt"></i> Документы по безопасности</h3>
+                    <ul class="document-list">
+                        <li>Лицензии на ведение деятельности</li>
+                        <li>Допуски СРО (при необходимости)</li>
+                        <li>Сертификаты соответствия</li>
+                        <li>Документы по охране труда</li>
+                        <li>Планы ликвидации аварий</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Условия абонентского обслуживания -->
+    <section class="subscription-service">
+        <div class="container">
+            <h2>Условия Абонентского Обслуживания</h2>
+            <div class="subscription-plans">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Базовый план</h3>
+                        <div class="plan-price">от 100 000 ₽/мес</div>
+                    </div>
+                    <div class="plan-features">
+                        <h4>Включено:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Консультации по безопасности</li>
+                            <li><i class="fas fa-check"></i> Выезд специалистов (до 2 раз в месяц)</li>
+                            <li><i class="fas fa-check"></i> Телефонная поддержка 24/7</li>
+                            <li><i class="fas fa-check"></i> Экстренный вызов (до 1 раза в месяц)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="plan-card recommended">
+                    <div class="plan-header">
+                        <h3>Стандартный план</h3>
+                        <div class="plan-price">от 200 000 ₽/мес</div>
+                        <div class="plan-badge">Рекомендуется</div>
+                    </div>
+                    <div class="plan-features">
+                        <h4>Включено:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Все из базового плана</li>
+                            <li><i class="fas fa-check"></i> Выезд специалистов (до 4 раз в месяц)</li>
+                            <li><i class="fas fa-check"></i> Экстренный вызов (до 3 раз в месяц)</li>
+                            <li><i class="fas fa-check"></i> Обучение персонала</li>
+                            <li><i class="fas fa-check"></i> Разработка планов ЛА</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Премиум план</h3>
+                        <div class="plan-price">от 350 000 ₽/мес</div>
+                    </div>
+                    <div class="plan-features">
+                        <h4>Включено:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Все из стандартного плана</li>
+                            <li><i class="fas fa-check"></i> Неограниченные консультации</li>
+                            <li><i class="fas fa-check"></i> Неограниченные экстренные вызовы</li>
+                            <li><i class="fas fa-check"></i> Персональный менеджер</li>
+                            <li><i class="fas fa-check"></i> Приоритетное обслуживание</li>
+                            <li><i class="fas fa-check"></i> Анализ рисков объекта</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества сотрудничества -->
+    <section class="cooperation-benefits">
+        <div class="container">
+            <h2>Преимущества Сотрудничества с АСС</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Быстрое реагирование</h3>
+                    <p>Время прибытия к месту ЧС не более 15 минут в пределах города</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Полная лицензированность</h3>
+                    <p>Все необходимые лицензии МЧС, СРО, сертификаты качества</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Опытные специалисты</h3>
+                    <p>50+ аттестованных специалистов с многолетним опытом</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Современное оборудование</h3>
+                    <p>Собственная техническая база с современным оборудованием</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Страхование ответственности</h3>
+                    <p>Полное страхование ответственности на сумму до 50 млн рублей</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Индивидуальный подход</h3>
+                    <p>Разработка индивидуальных решений для каждого клиента</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма запроса сотрудничества -->
+    <section class="cooperation-form">
+        <div class="container">
+            <h2>Запрос на Сотрудничество</h2>
+            <div class="form-container">
+                <form id="cooperation-form" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company-name">Название организации *</label>
+                            <input type="text" id="company-name" name="company" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-person">Контактное лицо *</label>
+                            <input type="text" id="contact-person" name="contact" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-type">Тип требуемых услуг *</label>
+                        <select id="service-type" name="service" required>
+                            <option value="">Выберите услугу</option>
+                            <option value="lrn">Ликвидация разливов нефтепродуктов</option>
+                            <option value="industrial">Промышленная безопасность</option>
+                            <option value="gas">Газоспасательные работы</option>
+                            <option value="chemical">Химическая безопасность</option>
+                            <option value="consulting">Консультационные услуги</option>
+                            <option value="subscription">Абонентское обслуживание</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="object-description">Описание объекта и требований</label>
+                        <textarea id="object-description" name="description" rows="4"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="urgency">Срочность</label>
+                        <select id="urgency" name="urgency">
+                            <option value="normal">Обычная</option>
+                            <option value="urgent">Срочная</option>
+                            <option value="emergency">Экстренная</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-emergency">
+                        <i class="fas fa-paper-plane"></i>
+                        Отправить Запрос
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7-XXX-XXX-XXXX (24/7)</p>
+                    <p><i class="fas fa-envelope"></i> info@ass-company.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Документы</h3>
+                    <ul>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="licenses.html#certificates">Сертификаты</a></li>
+                        <li><a href="licenses.html#sro">Допуски СРО</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="services.html">Все услуги</a></li>
+                        <li><a href="services.html#lrn">ЛРН</a></li>
+                        <li><a href="services.html#industrial">Промбезопасность</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="equipment.html">Силы и средства</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 АСС. Все права защищены. | <a href="privacy.html">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
